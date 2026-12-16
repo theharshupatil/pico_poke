@@ -17,8 +17,8 @@ SW6/SW3/SW4/SW2/SW5 ─► sync_debounce ─► btn_to_req ─► pico_cmd ─�
 |---|---|---|
 | SW6 (W) | H + | `1PR+1\r\n` — master, motor 1 |
 | SW3 (E) | H − | `1PR-1\r\n` |
-| SW4 (S) | V + | `1>1PR+1\r\n` — slave addr 1, motor 1 |
-| SW2 (N) | V − | `1>1PR-1\r\n` |
+| SW4 (S) | V + | `2PR+1\r\n` — master, motor 2 |
+| SW2 (N) | V − | `2PR-1\r\n` |
 | SW5 (C) | ABORT | `AB\r\n` — stops all motors on all controllers |
 
 Each press sends one command and nothing repeats while the button is held. A press

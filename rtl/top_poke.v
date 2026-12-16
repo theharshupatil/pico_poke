@@ -39,7 +39,7 @@ module top_poke #(
     // motors
     parameter integer H_A_ADDR = 0, H_A_CH = 1, H_A_INV = 0,
     parameter integer H_B_EN   = 0, H_B_ADDR = 0, H_B_CH = 2, H_B_INV = 0,
-    parameter integer V_A_ADDR = 1, V_A_CH = 1, V_A_INV = 0,
+    parameter integer V_A_ADDR = 0, V_A_CH = 2, V_A_INV = 0,   // V = master, motor 2 (both motors on one 8742)
     parameter integer V_B_EN   = 0, V_B_ADDR = 1, V_B_CH = 2, V_B_INV = 0,
     parameter integer TERM_CRLF       = 1,
     parameter integer LINE_GAP_CYCLES = 2_000_000,     // 10 ms

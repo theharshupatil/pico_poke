@@ -85,7 +85,7 @@ async def buttons_to_motor_commands(dut):
     await press_and_wait(dut, fake, "left", 1)
     await press_and_wait(dut, fake, "up", 1)
     await press_and_wait(dut, fake, "down", 1)
-    assert fake.lines == [b"1PR+1\r\n", b"1PR-1\r\n", b"1>1PR+1\r\n", b"1>1PR-1\r\n"], fake.lines
+    assert fake.lines == [b"1PR+1\r\n", b"1PR-1\r\n", b"2PR+1\r\n", b"2PR-1\r\n"], fake.lines
     assert not fake.errors and not mon.errors and fake.dup_segments == 0
     await Timer(50, unit="us")
     assert b"ARP OK" in uart.text and uart.text.count(b"OK\r\n") >= 5, uart.text
